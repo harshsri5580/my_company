@@ -25,9 +25,9 @@ const contacts = [
   },
   {
     icon: Mail,
-    title: "Partnerships",
-    value: "partnerships@codevertex.site",
-    href: "mailto:partnerships@codevertex.site",
+    title: "partners",
+    value: "partners@codevertex.site",
+    href: "mailto:partners@codevertex.site",
   },
   {
     icon: Phone,

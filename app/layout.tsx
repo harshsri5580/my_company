@@ -15,6 +15,10 @@ title: {
  description:
   "CodeVertex is a premium Software Development Company providing Custom Software Development, ERP, CRM, SaaS, AI Automation, Web Development, Mobile Apps, Desktop Applications and Enterprise Solutions worldwide.",
 
+  verification: {
+  google: "a8fWKXY4jYEKOekcTqwzN_5bxysVDQfqRdDtOXuOOeY",
+},
+
 keywords: [
   "Software Development Company",
   "Custom Software Development",

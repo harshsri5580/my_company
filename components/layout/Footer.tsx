@@ -63,7 +63,7 @@ export default function Footer() {
 
             <div className="mt-6 flex gap-3">
               <a
-  href="https://linkedin.com"
+  href="https://www.linkedin.com/company/codevertex-tech/"
   target="_blank"
   rel="noopener noreferrer"
   className="rounded-xl border border-white/10 px-4 py-3 text-slate-300 hover:border-cyan-400 hover:text-cyan-400"
@@ -72,7 +72,7 @@ export default function Footer() {
 </a>
 
             <a
-  href="https://t.me/yourusername"
+  href="https://t.me/CodeVertextech"
   target="_blank"
   rel="noopener noreferrer"
   className="rounded-xl border border-white/10 px-4 py-3 text-slate-300 hover:border-cyan-400 hover:text-cyan-400"
@@ -182,7 +182,7 @@ export default function Footer() {
   <p>© {new Date().getFullYear()} CodeVertex. All Rights Reserved.</p>
 
   <p className="mt-2">
-    Built with Next.js • Tailwind CSS • Cloudflare Pages
+    Built with Next.js • Tailwind CSS • Netlify
   </p>
 </div>
 

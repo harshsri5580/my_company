@@ -39,14 +39,14 @@ const contacts = [
   icon: Send,
   title: "Telegram",
   value: "@CodeVertex",
-  href: "https://t.me/yourusername",
+  href: "https://t.me/CodeVertextech",
   note: "Fastest way to reach our team.",
 },
  {
   icon: Send,
   title: "LinkedIn",
   value: "linkedin.com/company/codevertex",
-  href: "https://linkedin.com/company/codevertex",
+  href: "https://www.linkedin.com/company/codevertex-tech/",
   note: "Quick responses for business discussions.",
 },
 ];
@@ -143,7 +143,7 @@ export default function ContactPage() {
           </p>
 
           <Link
-            href="mailto:sales@codevertex.site"
+            href="mailto:hello@codevertex.site"
             className="mt-8 inline-flex items-center gap-2 rounded-xl bg-cyan-500 px-8 py-4 font-semibold text-white transition hover:bg-cyan-400"
           >
             Email Us
